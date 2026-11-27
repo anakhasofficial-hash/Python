@@ -1,0 +1,13 @@
+# wap to get the sum of odd numbers from the list
+
+number =[1,2,3,4,5,6,7,8,9,10]
+
+total = 0
+
+for i in number:
+
+    if i % 2 != 0:
+
+        total += i
+
+print(total)
